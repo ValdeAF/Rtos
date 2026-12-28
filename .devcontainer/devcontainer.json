@@ -1,0 +1,33 @@
+{
+  "name": "RV32I RTOS",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "context": ".."
+  },
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
+  "workspaceFolder": "/workspace",
+  "runArgs": ["--name", "rv32i_rtos_toolchain"],
+  "forwardPorts": [1234],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools",
+        "ms-vscode.makefile-tools",
+        "llvm-vs-code-extensions.vscode-clangd",
+        "sunshaoce.risc-v",
+        "ms-vscode.hexeditor",
+        "anthropic.claude-code"
+      ],
+      "settings": {
+        "C_Cpp.intelliSenseEngine": "disabled",
+        "clangd.arguments": ["--query-driver=/usr/bin/riscv64-unknown-elf-gcc"],
+        "files.associations": { "*.S": "riscv", "*.s": "riscv", "link.ld": "linkerscript" },
+        "[riscv]": {
+          "editor.quickSuggestions": { "other": true, "comments": false, "strings": false },
+          "editor.wordBasedSuggestions": "currentDocument",
+          "editor.suggest.snippetsPreventQuickSuggestions": false
+        }
+      }
+    }
+  }
+}

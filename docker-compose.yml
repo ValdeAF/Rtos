@@ -1,0 +1,14 @@
+services:
+  rtos-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: rv32i_rtos_toolchain
+    volumes:
+      - .:/workspace:rw
+    working_dir: /workspace
+    ports:
+      # Exposes QEMU's GDB server to your host machine / VS Code
+      - "1234:1234"
+    stdin_open: true  # -i flag (keeps STDIN open)
+    tty: true         # -t flag (allocates pseudo-TTY for interactive terminal)

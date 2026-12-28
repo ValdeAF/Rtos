@@ -1,0 +1,10 @@
+{
+    "files.associations": { "*.S": "riscv", "*.s": "riscv", "link.ld": "linkerscript" },
+    "C_Cpp.intelliSenseEngine": "disabled",
+    "clangd.arguments": ["--query-driver=/usr/bin/riscv64-unknown-elf-gcc"],
+    "[riscv]": {
+        "editor.quickSuggestions": { "other": true, "comments": false, "strings": false },
+        "editor.wordBasedSuggestions": "currentDocument",
+        "editor.suggest.snippetsPreventQuickSuggestions": false
+    }
+}
