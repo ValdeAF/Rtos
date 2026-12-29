@@ -12,6 +12,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     bear \
     qemu-system-misc \
     git \
+    openssh-client \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /workspace

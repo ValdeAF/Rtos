@@ -3,8 +3,8 @@ OUTPUT_FORMAT("elf32-littleriscv")
 ENTRY(_start)
 
 MEMORY {
-  FLASH (rx)  : ORIGIN = 0x20000000, LENGTH = 32M  /* adjust to your board */
-  RAM   (rwx) : ORIGIN = 0x80000000, LENGTH = 128M  /* adjust to your board */
+  FLASH (rx)  : ORIGIN = 0x20000000, LENGTH = 32M
+  RAM   (rwx) : ORIGIN = 0x80000000, LENGTH = 128M 
 }
 
 SECTIONS {
